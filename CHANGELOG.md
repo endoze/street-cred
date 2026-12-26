@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.1.11](https://github.com/endoze/street-cred/compare/v0.1.10...v0.1.11) - 2026-12-26
+
+### Other
+
+- trim debug info in the dev profile
+
 ## [0.1.8](https://github.com/endoze/street-cred/compare/v0.1.7...v0.1.8) - 2026-11-18
 
 ### Other
